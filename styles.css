@@ -23,9 +23,9 @@
   --warn-soft: rgba(217, 119, 6, 0.14);
 
   /* Signature TRIAD Colors (Light) */
-  --triad-coral: #E11D48;
-  --triad-teal: #0D9488;
-  --triad-amber: #D97706;
+  --triad-color-0: #BE123C;
+  --triad-color-1: #007A59;
+  --triad-color-2: #A84A00;
 
   --radius-card: 14px;
   --radius-pill: 999px;
@@ -33,9 +33,10 @@
 }
 
 html[data-palette="cb"] {
-  --triad-coral: #EA580C;
-  --triad-teal: #0284C7;
-  --triad-amber: #C026D3;
+  /* Okabe-Ito-inspired hues, darkened for contrast on light card surfaces. */
+  --triad-color-0: #005A8D;
+  --triad-color-1: #B14E00;
+  --triad-color-2: #007A59;
 }
 
 html[data-theme="dark"] {
@@ -63,15 +64,16 @@ html[data-theme="dark"] {
   --warn-soft: rgba(251, 191, 36, 0.16);
 
   /* Signature TRIAD Colors (Dark Default) */
-  --triad-coral: #FB7185;
-  --triad-teal: #2DD4BF;
-  --triad-amber: #FBBF24;
+  --triad-color-0: #FB7185;
+  --triad-color-1: #2DD4BF;
+  --triad-color-2: #FBBF24;
 }
 
 html[data-theme="dark"][data-palette="cb"] {
-  --triad-coral: #FB923C;
-  --triad-teal: #38BDF8;
-  --triad-amber: #E879F9;
+  /* Lighter variants preserve the same hue distinctions on dark cards. */
+  --triad-color-0: #56B4E9;
+  --triad-color-1: #FF9B38;
+  --triad-color-2: #00A878;
 }
 
 *, *::before, *::after {
@@ -528,9 +530,9 @@ html[data-theme="dark"] .icon-moon { display: none; }
   user-select: none;
 }
 
-.triad-card.color-0 { --sym-color: var(--triad-coral); }
-.triad-card.color-1 { --sym-color: var(--triad-teal); }
-.triad-card.color-2 { --sym-color: var(--triad-amber); }
+.triad-card.color-0 { --sym-color: var(--triad-color-0); }
+.triad-card.color-1 { --sym-color: var(--triad-color-1); }
+.triad-card.color-2 { --sym-color: var(--triad-color-2); }
 
 @media (hover: hover) {
   .triad-card:hover:not(:disabled):not(.selected):not(.hinted) {
@@ -777,9 +779,9 @@ html[data-theme="dark"] .pause-veil {
   border-radius: 50%;
   flex-shrink: 0;
 }
-.swatch-0 { background: var(--triad-coral); }
-.swatch-1 { background: var(--triad-teal); }
-.swatch-2 { background: var(--triad-amber); }
+.swatch-0 { background: var(--triad-color-0); }
+.swatch-1 { background: var(--triad-color-1); }
+.swatch-2 { background: var(--triad-color-2); }
 
 .mini-shape {
   width: 12px;
@@ -878,7 +880,7 @@ html[data-theme="dark"] .pause-veil {
 }
 
 .history-trio-meta .rainbow {
-  color: var(--triad-teal);
+  color: var(--triad-color-1);
   font-weight: 700;
 }
 

@@ -21,7 +21,7 @@
   const ATTR_LABELS = {
     number: ["1", "2", "3"],
     colorClassic: ["Coral", "Teal", "Amber"],
-    colorCB: ["Orange", "Sky", "Orchid"],
+    colorCB: ["Blue", "Orange", "Green"],
     shape: ["Hex", "Ellipse", "Wave"],
     shading: ["Open", "Striped", "Solid"],
   };
@@ -462,7 +462,7 @@
     const shapes = xs
       .map(
         (x) =>
-          `<g transform="translate(${x}, 30) scale(0.70)"><path d="${pathD}" fill="${fillVal}" stroke="var(--sym-color)" stroke-width="6.8" stroke-linejoin="round" stroke-linecap="round"/></g>`
+          `<g transform="translate(${x}, 30) scale(0.70)"><path d="${pathD}" fill="${fillVal}" stroke="var(--sym-color)" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round"/></g>`
       )
       .join("");
 
@@ -2020,7 +2020,7 @@
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
     const palette = state.settings.colorblind
-      ? ["#FB923C", "#38BDF8", "#E879F9", "#FACC15"]
+      ? ["#FF9B38", "#56B4E9", "#00A878", "#F0E442"]
       : ["#FB7185", "#2DD4BF", "#FBBF24", "#60A5FA"];
 
     const pieces = Array.from({ length: 72 }, () => ({
